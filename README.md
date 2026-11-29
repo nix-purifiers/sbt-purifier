@@ -2,8 +2,7 @@
 
 sbt-purifier keeps sbt's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 - **A lockfile.** `sbt-purifier lock` writes `sbt-purifier.lock.json` at
   the build root, with every file the build downloads (by URL, mirrors and
